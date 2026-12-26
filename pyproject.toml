@@ -15,3 +15,7 @@ Repository = "https://github.com/SuperInstance/cocapn-protocol"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/cocapn_protocol"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
